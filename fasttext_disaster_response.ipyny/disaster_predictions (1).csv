@@ -1,0 +1,11 @@
+tweet_text,predicted_category,confidence
+Flooding has damaged several homes.,infrastructure_and_utility_damage,99.21
+Please send clean drinking water.,requests_or_urgent_needs,84.26
+Many families have been evacuated.,displaced_people_and_evacuations,99.95
+A bridge collapsed after the earthquake.,infrastructure_and_utility_damage,99.63
+Several people are injured and need medical help.,requests_or_urgent_needs,53.06
+Volunteers are distributing food to survivors.,rescue_volunteering_or_donation_effort,98.9
+Missing child last seen near the shelter.,missing_or_found_people,65.06
+Stay indoors and follow official safety updates.,caution_and_advice,98.8
+Praying for everyone affected by the cyclone.,sympathy_and_support,99.95
+The weather is pleasant today.,other_relevant_information,48.93
