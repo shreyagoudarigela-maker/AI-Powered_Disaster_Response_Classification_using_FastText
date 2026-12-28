@@ -40,16 +40,22 @@ https://hybridragrti-rti.streamlit.app/
 ## Application Screenshots
 
 ### Home Page
-![Home Page](screenshots/home.png)
+![Home Page1](screenshots/fast_text_home1.png)
+![Home Page2](screenshots/fast_text_home2.png)
 
 ### Single Prediction
-![Single Prediction](screenshots/single_prediction.png)
+![Single Prediction1](screenshots/fast_text_single_pred1.png)
+![Single Prediction2](screenshots/fast_text_single_pred2.png)
 
 ### Bulk Prediction
-![Bulk Prediction](screenshots/bulk_prediction.png)
+![Bulk Prediction1](screenshots/fast_text_bulk_pred1.png)
+![Bulk Prediction2](screenshots/fast_text_bulk_pred2.png)
+![Bulk Prediction3](screenshots/fast_text_bulk_pred3.png)
 
 ### Model Analytics
-![Model Analytics](screenshots/model_analytics.png)
+![Model Analytics1](screenshots/model_performance1.png)
+![Model Analytics2](screenshots/model_analysis2.png)
+![Model Analytics3](screenshots/model_analysis3.png)
 
 ## Machine Learning and Deep Learning Models
 
@@ -317,5 +323,5 @@ B.Tech – Computer Science and Engineering
 
 Interested in Data Science, Artificial Intelligence, Machine Learning, NLP and Generative AI.
 
-GitHub: [shreyagoudarigela-maker](https://github.com/shreyagoudarigela-maker)
+GitHub: (https://github.com/shreyagoudarigela-maker/AI-Powered_Disaster_Response_Classification_using_FastText)
 Linkedin:
