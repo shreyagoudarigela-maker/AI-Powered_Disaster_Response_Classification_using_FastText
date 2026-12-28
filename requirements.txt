@@ -1,9 +1,9 @@
-streamlit
-tensorflow
-gensim
+streamlit==1.69.0
+tensorflow==2.22.1
+gensim==4.4.0
 scikit-learn==1.6.1
-numpy
-pandas
-matplotlib
-seaborn
-joblib
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
