@@ -10,7 +10,7 @@ The application helps identify important disaster-related information such as ur
 
 ## Live Demo
 
-https://hybridragrti-rti.streamlit.app/
+https://ai-powereddisasterresponseclassificationusingfasttext-ann.streamlit.app/
 
 ## Project Objective
 
