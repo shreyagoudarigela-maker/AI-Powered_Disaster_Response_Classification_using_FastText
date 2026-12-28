@@ -323,5 +323,6 @@ B.Tech – Computer Science and Engineering
 
 Interested in Data Science, Artificial Intelligence, Machine Learning, NLP and Generative AI.
 
-GitHub: (https://github.com/shreyagoudarigela-maker/AI-Powered_Disaster_Response_Classification_using_FastText)
-Linkedin:
+GitHub: https://github.com/shreyagoudarigela-maker/AI-Powered_Disaster_Response_Classification_using_FastText
+
+Linkedin: https://lnkd.in/p/dnGfukpH
